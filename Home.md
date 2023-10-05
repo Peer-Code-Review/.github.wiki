@@ -5,6 +5,6 @@ Here we aim to provide information about how to effectively use PCR and collabor
 ## Languages Supported
 
 Languages supported and reviewed rely heavily on the members of the organization. Currently, PCR supports the following languages:
-1. C++
-1. Python
+1. **C++**
+1. **Python**
 1. Julia (Starting Spring 2024)
