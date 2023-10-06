@@ -1,4 +1,4 @@
-# Welcome to the Applied Math's PCR wiki!
+# Welcome to the Applied Math's PCR Wiki!
 
 Here we aim to provide information about how to effectively use PCR and collaborate with peers. Please take a look at the available pages to learn more about PCR and how to get started.
 
